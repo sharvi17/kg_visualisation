@@ -1,0 +1,16 @@
+disease,disease_node,gene,gene_node,source_type,depth,relevance,dir
+GM1 Gangliosidosis,Disease::PROJECT::GM1_Gangliosidosis,GLB1,Gene::2720,curated,0,1.0,-1
+Tay-Sachs,Disease::PROJECT::Tay_Sachs,HEXA,Gene::3073,curated,0,1.0,-1
+Sandhoff,Disease::PROJECT::Sandhoff,HEXB,Gene::3074,curated,0,1.0,-1
+Gaucher,Disease::PROJECT::Gaucher,GBA,Gene::2629,curated,0,1.0,-1
+Fabry,Disease::PROJECT::Fabry,GLA,Gene::2717,curated,0,1.0,-1
+Pompe,Disease::PROJECT::Pompe,GAA,Gene::2548,curated,0,1.0,-1
+Sanfilippo,Disease::PROJECT::Sanfilippo,SGSH,Gene::6448,curated,0,1.0,-1
+Sanfilippo,Disease::PROJECT::Sanfilippo,NAGLU,Gene::4669,curated,0,1.0,-1
+Sanfilippo,Disease::PROJECT::Sanfilippo,HGSNAT,Gene::138050,curated,0,1.0,-1
+Sanfilippo,Disease::PROJECT::Sanfilippo,GNS,Gene::2799,curated,0,1.0,-1
+MPS I,Disease::PROJECT::MPS_I,IDUA,Gene::3425,curated,0,1.0,-1
+Niemann-Pick A/B,Disease::PROJECT::Niemann_Pick_A_B,SMPD1,Gene::6609,curated,0,1.0,-1
+Krabbe,Disease::PROJECT::Krabbe,GALC,Gene::2581,curated,0,1.0,-1
+MLD,Disease::PROJECT::MLD,ARSA,Gene::410,curated,0,1.0,-1
+Cystinosis,Disease::PROJECT::Cystinosis,CTNS,Gene::1497,curated,0,1.0,-1

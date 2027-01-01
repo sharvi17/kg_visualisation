@@ -1,0 +1,13 @@
+disease_name,disease_id,original_disease_name,disease_exists,intended_genes,associated_genes_found,found_gene_ids,associated_symptoms_found,missing_genes,missing_connections,relevant_compounds_found,relevant_drugs_found,predicted_drugs_found,valid_disease_to_compound_paths,valid_disease_to_drug_paths
+GM1 Gangliosidosis,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,True,GLB1,1,Gene::2720,4,,,1,1,10,1,1
+Tay-Sachs,Disease::PROJECT::Tay_Sachs,Tay-Sachs,True,HEXA,1,Gene::3073,5,,,12,12,10,12,12
+Sandhoff,Disease::PROJECT::Sandhoff,Sandhoff,True,HEXB,1,Gene::3074,5,,,1,1,7,1,1
+Gaucher,Disease::PROJECT::Gaucher,Gaucher,True,GBA1,1,Gene::2629,0,GBA1,gene GBA1 missing,0,0,6,0,0
+Fabry,Disease::PROJECT::Fabry,Fabry,True,GLA,1,Gene::2717,1,,,3,3,9,3,3
+Pompe,Disease::PROJECT::Pompe,Pompe,True,GAA,1,Gene::2548,3,,,37,37,10,37,37
+Sanfilippo,Disease::PROJECT::Sanfilippo,Sanfilippo,True,SGSH | NAGLU | HGSNAT | GNS,4,Gene::138050 | Gene::2799 | Gene::4669 | Gene::6448,3,,,11,11,10,11,11
+MPS I,Disease::PROJECT::MPS_I,MPS I,True,IDUA,1,Gene::3425,1,,,6,6,10,6,6
+Niemann-Pick A/B,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,True,SMPD1,1,Gene::6609,2,,,5,5,9,5,5
+Krabbe,Disease::PROJECT::Krabbe,Krabbe,True,GALC,1,Gene::2581,3,,,0,0,5,0,0
+Metachromatic Leukodystrophy (MLD),Disease::PROJECT::MLD,MLD,True,ARSA,1,Gene::410,6,,,2,2,10,2,2
+Cystinosis,Disease::PROJECT::Cystinosis,Cystinosis,True,CTNS,1,Gene::1497,1,,,1,1,6,1,1

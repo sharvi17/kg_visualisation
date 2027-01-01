@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hetionet Rare Disease Knowledge Graph Explorer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-switcher">
+        <button id="graphMenuToggle" class="brand-mark" type="button" aria-label="Choose graph" aria-haspopup="true" aria-expanded="false">HG</button>
+        <div id="graphMenu" class="graph-menu hidden" role="menu">
+          <button id="switchRareGraph" type="button" role="menuitem">Hetionet rare-disease graph</button>
+          <button id="switchGM1Graph" type="button" role="menuitem">GM1 / UGCG graph</button>
+        </div>
+      </div>
+      <div>
+        <h1 id="appTitle">Hetionet Rare Disease Knowledge Graph Explorer</h1>
+        <p>Disease-focused biomedical network research platform</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div><span id="statDiseases" data-original="{{ disease_count }}">{{ disease_count }}</span><small>Diseases</small></div>
+      <div><span id="statNodes" data-original="{{ node_count }}">{{ node_count }}</span><small>Nodes</small></div>
+      <div><span id="statEdges" data-original="{{ edge_count }}">{{ edge_count }}</span><small>Edges</small></div>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <aside class="left-panel panel">
+      <div class="panel-heading">
+        <h2 id="leftPanelTitle">Rare Diseases</h2>
+        <span id="diseaseCountBadge">12</span>
+      </div>
+      <input id="diseaseSearch" class="search" type="search" placeholder="Search diseases or genes">
+      <nav id="diseaseList" class="disease-list" aria-label="Rare disease selection"></nav>
+      <nav id="gm1Selector" class="disease-list hidden" aria-label="GM1 graph selection">
+        <button id="gm1RootButton" class="disease-item active" type="button">
+          <strong>GM1 gangliosidosis</strong>
+          <small>UGCG-focused pathway and candidate network</small>
+        </button>
+      </nav>
+
+      <div id="gm1Legend" class="legend hidden">
+        <h3>GM1 graph key</h3>
+        <div><span class="dot disease"></span>GM1 study focus</div>
+        <div><span class="dot gene"></span>Protein / gene</div>
+        <div><span class="dot reaction"></span>Reactome reaction</div>
+        <div><span class="dot metabolite"></span>Metabolite</div>
+        <div><span class="dot candidate"></span>UGCG ranked candidate</div>
+        <small>Dashed GM1 links are study-context guides; solid edges come from the supplied graph.</small>
+      </div>
+    </aside>
+
+    <section class="center-panel">
+      <div class="graph-toolbar">
+        <div class="graph-title">
+          <button id="stepRevealButton" class="step-reveal-button hidden" type="button" aria-label="Reveal symptoms" title="Reveal symptoms" disabled>→</button>
+          <div>
+            <span id="graphEyebrow" class="eyebrow">Current disease</span>
+            <h2 id="selectedDiseaseName">Select a disease</h2>
+          </div>
+        </div>
+        <div id="rareToolbarActions" class="toolbar-actions">
+          <button id="fitButton" title="Fit graph">Fit</button>
+          <button id="resetButton" title="Reset progressive view">Reset</button>
+          <button id="pathButton" class="primary" title="Show available paths">Show Available Paths</button>
+          <button id="fullGraphButton" title="Show the complete extracted knowledge graph">Whole Knowledge Graph</button>
+        </div>
+        <div id="gm1ToolbarActions" class="toolbar-actions hidden" role="group" aria-label="GM1 graph views">
+          <button id="gm1PathwayButton" type="button">Pathway</button>
+          <button id="gm1TopFiveButton" class="primary" type="button">Top 5</button>
+          <button id="gm1TopTwentyButton" type="button">Top 20</button>
+          <button id="gm1AllButton" type="button" title="Show all supplied GM1 graph nodes and edges" aria-label="All source evidence">All</button>
+          <button id="gm1FitButton" type="button" title="Fit graph">Fit</button>
+        </div>
+      </div>
+
+      <div id="graph" aria-label="Interactive Cytoscape knowledge graph"></div>
+      <div id="rareLegend" class="legend graph-legend">
+        <h3>Node categories</h3>
+        <div><span class="dot disease"></span>Disease</div>
+        <div><span class="dot gene"></span>Gene</div>
+        <div><span class="dot compound"></span>Compound / drug</div>
+        <div><span class="dot symptom"></span>Symptom</div>
+        <div><span class="dot tier-a"></span>Predicted Tier A [Direct Mapping]</div>
+        <div><span class="dot tier-b"></span>Predicted Tier B [GNN Prediction]</div>
+        <small>Tier A links use supplied gene relationships; dashed Tier B lines are GNN predictions to the disease.</small>
+      </div>
+
+      <div class="graph-status">
+        <span id="graphStatus">Choose a disease to begin</span>
+      </div>
+
+      <div id="pathDrawer" class="path-drawer hidden">
+        <div class="drawer-heading">
+          <h3>Available paths</h3>
+          <button id="closePaths" aria-label="Close paths">×</button>
+        </div>
+        <div id="pathList"></div>
+      </div>
+    </section>
+
+    <aside class="right-panel">
+      <section class="panel info-panel">
+        <div class="panel-heading"><h2 id="nodePanelTitle">Node information</h2></div>
+        <div id="nodeDetails" class="node-details empty-state">
+          <p>Select a node to inspect its identifier, category, and connections.</p>
+        </div>
+      </section>
+
+      <section class="panel prediction-panel">
+        <div class="panel-heading">
+          <h2 id="predictionPanelTitle">Predicted drug candidates</h2>
+          <span id="predictionBadge" class="prediction-badge">Tier A / Tier B</span>
+        </div>
+        <div id="predictionList" class="prediction-list">
+          <p class="empty-state">Select a disease to view predicted drug candidates.</p>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <div id="productTour" aria-label="Graph feature guide">
+    <aside id="tourReveal" class="tour-tip hidden" data-placement="below" role="note">
+      <button class="tour-dismiss" type="button" aria-label="Close graph reveal tip">×</button>
+      <p>Click here to reveal the selected disease's graph one layer at a time: symptoms, genes, then predicted Tier A and Tier B compounds.</p>
+    </aside>
+    <aside id="tourInfo" class="tour-tip hidden" data-placement="below" role="note">
+      <button class="tour-dismiss" type="button" aria-label="Close node information tip">×</button>
+      <p>Information about the selected node, including its disease-context summary, appears here.</p>
+    </aside>
+    <aside id="tourNode" class="tour-tip hidden" data-placement="right" role="note">
+      <button class="tour-dismiss" type="button" aria-label="Close graph node tip">×</button>
+      <p>Click a graph node to reveal a few representative connections and see its information in the right panel.</p>
+    </aside>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+disease,selected_from_tier,compound_id,compound,gnn_score,gnn_pct,ev_total,combined,disease_id,disease_name,drug_id,drug_name,tier_label,rank,is_prediction
+Cystinosis,A_direct,Compound::DB00138,L-Cystine,0.15935692,0.2450288646568313,0.15,0.6225144323284156,Disease::PROJECT::Cystinosis,Cystinosis,Compound::DB00138,L-Cystine,Tier A,1,True
+Cystinosis,B_gnn_suggested,Compound::DB00795,Sulfasalazine,0.8966753,0.9769082745349583,0.0,0.48845413726747916,Disease::PROJECT::Cystinosis,Cystinosis,Compound::DB00795,Sulfasalazine,Tier B,1,True
+Cystinosis,B_gnn_suggested,Compound::DB00867,Ritodrine,0.87642545,0.9685695958948044,0.0,0.4842847979474022,Disease::PROJECT::Cystinosis,Cystinosis,Compound::DB00867,Ritodrine,Tier B,2,True
+Cystinosis,B_gnn_suggested,Compound::DB00449,Dipivefrin,0.8637589,0.962796664528544,0.0,0.481398332264272,Disease::PROJECT::Cystinosis,Cystinosis,Compound::DB00449,Dipivefrin,Tier B,3,True
+Cystinosis,B_gnn_suggested,Compound::DB01408,Bambuterol,0.8210227,0.9345734445157152,0.0,0.4672867222578576,Disease::PROJECT::Cystinosis,Cystinosis,Compound::DB01408,Bambuterol,Tier B,4,True
+Cystinosis,B_gnn_suggested,Compound::DB00677,Isoflurophate,0.8161119,0.9288005131494548,0.0,0.4644002565747274,Disease::PROJECT::Cystinosis,Cystinosis,Compound::DB00677,Isoflurophate,Tier B,5,True
+Fabry,A_direct,Compound::DB00419,Miglustat,0.3599881,0.6330981398332264,0.4,0.8165490699166131,Disease::PROJECT::Fabry,Fabry,Compound::DB00419,Miglustat,Tier A,1,True
+Fabry,A_direct,Compound::DB00305,Mitomycin,0.7585984,0.8813341885824246,0.2,0.6906670942912123,Disease::PROJECT::Fabry,Fabry,Compound::DB00305,Mitomycin,Tier A,2,True
+Fabry,A_direct,Compound::DB01034,Cerulenin,0.24018085,0.46889031430404104,0.2,0.4844451571520205,Disease::PROJECT::Fabry,Fabry,Compound::DB01034,Cerulenin,Tier A,3,True
+Fabry,A_direct,Compound::DB00170,Menadione,0.19893838,0.4021808851828095,0.2,0.45109044259140474,Disease::PROJECT::Fabry,Fabry,Compound::DB00170,Menadione,Tier A,4,True
+Fabry,B_gnn_suggested,Compound::DB00795,Sulfasalazine,0.8980755,0.9769082745349583,0.0,0.48845413726747916,Disease::PROJECT::Fabry,Fabry,Compound::DB00795,Sulfasalazine,Tier B,1,True
+Fabry,B_gnn_suggested,Compound::DB01436,Alfacalcidol,0.8591306,0.9602309172546504,0.0,0.4801154586273252,Disease::PROJECT::Fabry,Fabry,Compound::DB01436,Alfacalcidol,Tier B,2,True
+Fabry,B_gnn_suggested,Compound::DB01408,Bambuterol,0.8223345,0.9345734445157152,0.0,0.4672867222578576,Disease::PROJECT::Fabry,Fabry,Compound::DB01408,Bambuterol,Tier B,3,True
+Fabry,B_gnn_suggested,Compound::DB00146,Calcidiol,0.8061766,0.9191789608723541,0.0,0.45958948043617703,Disease::PROJECT::Fabry,Fabry,Compound::DB00146,Calcidiol,Tier B,4,True
+Fabry,B_gnn_suggested,Compound::DB01252,Mitiglinide,0.8002393,0.9134060295060936,0.0,0.4567030147530468,Disease::PROJECT::Fabry,Fabry,Compound::DB01252,Mitiglinide,Tier B,5,True
+GM1 Gangliosidosis,A_direct,Compound::CHEMBL4281031,CHEMBL4281031,0.31593272,0.5766516998075689,0.8,0.7883258499037844,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::CHEMBL4281031,CHEMBL4281031,Tier A,1,True
+GM1 Gangliosidosis,A_direct,Compound::CHEMBL4288931,CHEMBL4288931,0.29793477,0.5484284797947402,0.8,0.7742142398973701,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::CHEMBL4288931,CHEMBL4288931,Tier A,2,True
+GM1 Gangliosidosis,A_direct,Compound::CHEMBL4085739,CHEMBL4085739,0.29605362,0.5452212957023733,0.8,0.7726106478511867,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::CHEMBL4085739,CHEMBL4085739,Tier A,3,True
+GM1 Gangliosidosis,A_direct,Compound::CHEMBL4090899,CHEMBL4090899,0.2920985,0.5375240538806928,0.8,0.7687620269403463,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::CHEMBL4090899,CHEMBL4090899,Tier A,4,True
+GM1 Gangliosidosis,A_direct,Compound::CHEMBL1911831,CHEMBL1911831,0.28714192,0.5317511225144324,0.8,0.7658755612572161,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::CHEMBL1911831,CHEMBL1911831,Tier A,5,True
+GM1 Gangliosidosis,B_gnn_suggested,Compound::DB00993,Azathioprine,0.9320946,0.9929441949967928,0.0,0.4964720974983964,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::DB00993,Azathioprine,Tier B,1,True
+GM1 Gangliosidosis,B_gnn_suggested,Compound::DB00958,Carboplatin,0.9118103,0.9858883899935856,0.0,0.4929441949967928,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::DB00958,Carboplatin,Tier B,2,True
+GM1 Gangliosidosis,B_gnn_suggested,Compound::DB02300,Calcipotriol,0.90915585,0.9846055163566388,0.0,0.4923027581783194,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::DB02300,Calcipotriol,Tier B,3,True
+GM1 Gangliosidosis,B_gnn_suggested,Compound::DB00491,Miglitol,0.81784534,0.935856318152662,0.0,0.467928159076331,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::DB00491,Miglitol,Tier B,4,True
+GM1 Gangliosidosis,B_gnn_suggested,Compound::DB00774,Hydroflumethiazide,0.8130899,0.9320076972418216,0.0,0.4660038486209108,Disease::PROJECT::GM1_Gangliosidosis,GM1 Gangliosidosis,Compound::DB00774,Hydroflumethiazide,Tier B,5,True
+Gaucher,A_direct,Compound::DB00419,Miglustat,0.38853034,0.6324567030147531,0.4,0.8162283515073765,Disease::PROJECT::Gaucher,Gaucher,Compound::DB00419,Miglustat,Tier A,1,True
+Gaucher,B_gnn_suggested,Compound::DB00795,Sulfasalazine,0.89422363,0.9769082745349583,0.0,0.48845413726747916,Disease::PROJECT::Gaucher,Gaucher,Compound::DB00795,Sulfasalazine,Tier B,1,True
+Gaucher,B_gnn_suggested,Compound::DB00867,Ritodrine,0.8735611,0.9685695958948044,0.0,0.4842847979474022,Disease::PROJECT::Gaucher,Gaucher,Compound::DB00867,Ritodrine,Tier B,2,True
+Gaucher,B_gnn_suggested,Compound::DB00449,Dipivefrin,0.8606459,0.962796664528544,0.0,0.481398332264272,Disease::PROJECT::Gaucher,Gaucher,Compound::DB00449,Dipivefrin,Tier B,3,True
+Gaucher,B_gnn_suggested,Compound::DB01436,Alfacalcidol,0.8541129,0.9602309172546504,0.0,0.4801154586273252,Disease::PROJECT::Gaucher,Gaucher,Compound::DB01436,Alfacalcidol,Tier B,4,True
+Gaucher,B_gnn_suggested,Compound::DB01408,Bambuterol,0.81727326,0.9345734445157152,0.0,0.4672867222578576,Disease::PROJECT::Gaucher,Gaucher,Compound::DB01408,Bambuterol,Tier B,5,True
+Krabbe,B_gnn_suggested,Compound::DB00851,Dacarbazine,0.9405456,0.994868505452213,0.0,0.4974342527261065,Disease::PROJECT::Krabbe,Krabbe,Compound::DB00851,Dacarbazine,Tier B,1,True
+Krabbe,B_gnn_suggested,Compound::DB01599,Probucol,0.85185164,0.9531751122514432,0.0,0.4765875561257216,Disease::PROJECT::Krabbe,Krabbe,Compound::DB01599,Probucol,Tier B,2,True
+Krabbe,B_gnn_suggested,Compound::DB01408,Bambuterol,0.8214983,0.9345734445157152,0.0,0.4672867222578576,Disease::PROJECT::Krabbe,Krabbe,Compound::DB01408,Bambuterol,Tier B,3,True
+Krabbe,B_gnn_suggested,Compound::DB00146,Calcidiol,0.80727404,0.9191789608723541,0.0,0.45958948043617703,Disease::PROJECT::Krabbe,Krabbe,Compound::DB00146,Calcidiol,Tier B,4,True
+Krabbe,B_gnn_suggested,Compound::DB01303,Oxtriphylline,0.7913932,0.9050673508659397,0.0,0.45253367543296985,Disease::PROJECT::Krabbe,Krabbe,Compound::DB01303,Oxtriphylline,Tier B,5,True
+MLD,A_direct,Compound::DB08877,Ruxolitinib,0.56865895,0.7844772289929441,0.08126068205784258,0.6631075546892806,Disease::PROJECT::MLD,MLD,Compound::DB08877,Ruxolitinib,Tier A,1,True
+MLD,A_direct,Compound::DB01141,Micafungin,0.16749132,0.3033996151379089,0.15,0.6516998075689544,Disease::PROJECT::MLD,MLD,Compound::DB01141,Micafungin,Tier A,2,True
+MLD,A_direct,Compound::DB06616,Bosutinib,0.3784761,0.63566388710712,0.08946288025748253,0.6160415444118351,Disease::PROJECT::MLD,MLD,Compound::DB06616,Bosutinib,Tier A,3,True
+MLD,A_direct,Compound::DB00172,L-Proline,0.20041314,0.39127645926876203,0.1,0.5289715629677144,Disease::PROJECT::MLD,MLD,Compound::DB00172,L-Proline,Tier A,4,True
+MLD,A_direct,Compound::DB08873,Boceprevir,0.2594214,0.47787042976266836,0.08476745630876835,0.5214934025772286,Disease::PROJECT::MLD,MLD,Compound::DB08873,Boceprevir,Tier A,5,True
+MLD,B_gnn_suggested,Compound::DB00443,Betamethasone,0.9569063,0.9967928159076331,0.0,0.49839640795381657,Disease::PROJECT::MLD,MLD,Compound::DB00443,Betamethasone,Tier B,1,True
+MLD,B_gnn_suggested,Compound::DB01234,Dexamethasone,0.94719636,0.9955099422706863,0.0,0.49775497113534317,Disease::PROJECT::MLD,MLD,Compound::DB01234,Dexamethasone,Tier B,2,True
+MLD,B_gnn_suggested,Compound::DB00588,Fluticasone Propionate,0.9351144,0.9935856318152662,0.0,0.4967928159076331,Disease::PROJECT::MLD,MLD,Compound::DB00588,Fluticasone Propionate,Tier B,3,True
+MLD,B_gnn_suggested,Compound::DB00570,Vinblastine,0.8876832,0.9737010904425915,0.0,0.4868505452212957,Disease::PROJECT::MLD,MLD,Compound::DB00570,Vinblastine,Tier B,4,True
+MLD,B_gnn_suggested,Compound::DB01008,Busulfan,0.79645395,0.9108402822322001,0.0,0.4554201411161001,Disease::PROJECT::MLD,MLD,Compound::DB01008,Busulfan,Tier B,5,True
+MPS I,A_direct,Compound::DB00445,Epirubicin,0.9525416,0.9961513790891597,0.2,0.9980756895445799,Disease::PROJECT::MPS_I,MPS I,Compound::DB00445,Epirubicin,Tier A,1,True
+MPS I,A_direct,Compound::DB00997,Doxorubicin,0.91771096,0.9884541372674791,0.2,0.9942270686337396,Disease::PROJECT::MPS_I,MPS I,Compound::DB00997,Doxorubicin,Tier A,2,True
+MPS I,A_direct,Compound::DB01204,Mitoxantrone,0.85694313,0.9583066067992303,0.2,0.9791533033996151,Disease::PROJECT::MPS_I,MPS I,Compound::DB01204,Mitoxantrone,Tier A,3,True
+MPS I,A_direct,Compound::DB01254,Dasatinib,0.4376882,0.6876202694034638,0.2,0.8438101347017319,Disease::PROJECT::MPS_I,MPS I,Compound::DB01254,Dasatinib,Tier A,4,True
+MPS I,A_direct,Compound::DB08912,Dabrafenib,0.41549847,0.667735728030789,0.2,0.8338678640153945,Disease::PROJECT::MPS_I,MPS I,Compound::DB08912,Dabrafenib,Tier A,5,True
+MPS I,B_gnn_suggested,Compound::DB01042,Melphalan,0.9179145,0.9890955740859525,0.0,0.49454778704297625,Disease::PROJECT::MPS_I,MPS I,Compound::DB01042,Melphalan,Tier B,1,True
+MPS I,B_gnn_suggested,Compound::DB00846,Flurandrenolide,0.9174989,0.9878127004490058,0.0,0.4939063502245029,Disease::PROJECT::MPS_I,MPS I,Compound::DB00846,Flurandrenolide,Tier B,2,True
+MPS I,B_gnn_suggested,Compound::DB02300,Calcipotriol,0.91346145,0.9846055163566388,0.0,0.4923027581783194,Disease::PROJECT::MPS_I,MPS I,Compound::DB02300,Calcipotriol,Tier B,3,True
+MPS I,B_gnn_suggested,Compound::DB00293,Raltitrexed,0.8440193,0.9474021808851828,0.0,0.4737010904425914,Disease::PROJECT::MPS_I,MPS I,Compound::DB00293,Raltitrexed,Tier B,4,True
+MPS I,B_gnn_suggested,Compound::DB01210,Levobunolol,0.8104122,0.9211032713277743,0.0,0.4605516356638871,Disease::PROJECT::MPS_I,MPS I,Compound::DB01210,Levobunolol,Tier B,5,True
+Niemann-Pick A/B,A_direct,Compound::DB01024,Mycophenolic acid,0.7564161,0.8742783835792175,0.2,0.9371391917896088,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,Compound::DB01024,Mycophenolic acid,Tier A,1,True
+Niemann-Pick A/B,A_direct,Compound::DB00381,Amlodipine,0.5227539,0.7344451571520205,0.15,0.7422225785760102,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,Compound::DB00381,Amlodipine,Tier A,2,True
+Niemann-Pick A/B,A_direct,Compound::DB00857,Terbinafine,0.12183527,0.1379089159717768,0.2,0.5689544579858884,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,Compound::DB00857,Terbinafine,Tier A,3,True
+Niemann-Pick A/B,A_direct,Compound::DB00477,Chlorpromazine,0.111164615,0.10198845413726748,0.15,0.42599422706863366,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,Compound::DB00477,Chlorpromazine,Tier A,4,True
+Niemann-Pick A/B,B_gnn_suggested,Compound::DB01047,Fluocinonide,0.9185267,0.9903784477228993,0.0,0.49518922386144965,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,Compound::DB01047,Fluocinonide,Tier B,1,True
+Niemann-Pick A/B,B_gnn_suggested,Compound::DB00846,Flurandrenolide,0.916334,0.9878127004490058,0.0,0.4939063502245029,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,Compound::DB00846,Flurandrenolide,Tier B,2,True
+Niemann-Pick A/B,B_gnn_suggested,Compound::DB00421,Spironolactone,0.8205112,0.9339320076972418,0.0,0.4669660038486209,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,Compound::DB00421,Spironolactone,Tier B,3,True
+Niemann-Pick A/B,B_gnn_suggested,Compound::DB00774,Hydroflumethiazide,0.81915945,0.9320076972418216,0.0,0.4660038486209108,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,Compound::DB00774,Hydroflumethiazide,Tier B,4,True
+Niemann-Pick A/B,B_gnn_suggested,Compound::DB00839,Tolazamide,0.7922639,0.9063502245028865,0.0,0.45317511225144325,Disease::PROJECT::Niemann_Pick_A_B,Niemann-Pick A/B,Compound::DB00839,Tolazamide,Tier B,5,True
+Pompe,A_direct,Compound::DB00443,Betamethasone,0.95749706,0.9967928159076331,0.2,0.9983964079538166,Disease::PROJECT::Pompe,Pompe,Compound::DB00443,Betamethasone,Tier A,1,True
+Pompe,A_direct,Compound::DB00445,Epirubicin,0.9523926,0.9961513790891597,0.2,0.9980756895445799,Disease::PROJECT::Pompe,Pompe,Compound::DB00445,Epirubicin,Tier A,2,True
+Pompe,A_direct,Compound::DB01234,Dexamethasone,0.947913,0.9955099422706863,0.2,0.9977549711353432,Disease::PROJECT::Pompe,Pompe,Compound::DB01234,Dexamethasone,Tier A,3,True
+Pompe,A_direct,Compound::DB00997,Doxorubicin,0.91746217,0.9884541372674791,0.2,0.9942270686337396,Disease::PROJECT::Pompe,Pompe,Compound::DB00997,Doxorubicin,Tier A,4,True
+Pompe,A_direct,Compound::DB00563,Methotrexate,0.9141498,0.9852469531751122,0.2,0.9926234765875561,Disease::PROJECT::Pompe,Pompe,Compound::DB00563,Methotrexate,Tier A,5,True
+Pompe,B_gnn_suggested,Compound::DB00851,Dacarbazine,0.94140977,0.994868505452213,0.0,0.4974342527261065,Disease::PROJECT::Pompe,Pompe,Compound::DB00851,Dacarbazine,Tier B,1,True
+Pompe,B_gnn_suggested,Compound::DB00867,Ritodrine,0.87801373,0.9685695958948044,0.0,0.4842847979474022,Disease::PROJECT::Pompe,Pompe,Compound::DB00867,Ritodrine,Tier B,2,True
+Pompe,B_gnn_suggested,Compound::DB01436,Alfacalcidol,0.8583891,0.9602309172546504,0.0,0.4801154586273252,Disease::PROJECT::Pompe,Pompe,Compound::DB01436,Alfacalcidol,Tier B,3,True
+Pompe,B_gnn_suggested,Compound::DB00146,Calcidiol,0.8041816,0.9185375240538807,0.0,0.45926876202694034,Disease::PROJECT::Pompe,Pompe,Compound::DB00146,Calcidiol,Tier B,4,True
+Pompe,B_gnn_suggested,Compound::DB01252,Mitiglinide,0.7993512,0.9146889031430404,0.0,0.4573444515715202,Disease::PROJECT::Pompe,Pompe,Compound::DB01252,Mitiglinide,Tier B,5,True
+Sandhoff,A_direct,Compound::DB00419,Miglustat,0.3409828,0.6337395766516998,0.4,0.8168697883258499,Disease::PROJECT::Sandhoff,Sandhoff,Compound::DB00419,Miglustat,Tier A,1,True
+Sandhoff,A_direct,Compound::DB08916,Afatinib,0.36582682,0.6561898652982682,0.2,0.578094932649134,Disease::PROJECT::Sandhoff,Sandhoff,Compound::DB08916,Afatinib,Tier A,2,True
+Sandhoff,B_gnn_suggested,Compound::DB00851,Dacarbazine,0.94150054,0.994868505452213,0.0,0.4974342527261065,Disease::PROJECT::Sandhoff,Sandhoff,Compound::DB00851,Dacarbazine,Tier B,1,True
+Sandhoff,B_gnn_suggested,Compound::DB00958,Carboplatin,0.91611934,0.9858883899935856,0.0,0.4929441949967928,Disease::PROJECT::Sandhoff,Sandhoff,Compound::DB00958,Carboplatin,Tier B,2,True
+Sandhoff,B_gnn_suggested,Compound::DB00867,Ritodrine,0.87852913,0.9685695958948044,0.0,0.4842847979474022,Disease::PROJECT::Sandhoff,Sandhoff,Compound::DB00867,Ritodrine,Tier B,3,True
+Sandhoff,B_gnn_suggested,Compound::DB01599,Probucol,0.85434514,0.9538165490699166,0.0,0.4769082745349583,Disease::PROJECT::Sandhoff,Sandhoff,Compound::DB01599,Probucol,Tier B,4,True
+Sandhoff,B_gnn_suggested,Compound::DB00146,Calcidiol,0.8001267,0.9159717767799872,0.0,0.4579858883899936,Disease::PROJECT::Sandhoff,Sandhoff,Compound::DB00146,Calcidiol,Tier B,5,True
+Sanfilippo,A_direct,Compound::DB01254,Dasatinib,0.46752086,0.6869788325849904,0.7806402222266666,0.8434894162924952,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB01254,Dasatinib,Tier A,1,True
+Sanfilippo,A_direct,Compound::DB06616,Bosutinib,0.4082062,0.6369467607440668,0.558344292593671,0.6760928551930158,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB06616,Bosutinib,Tier A,2,True
+Sanfilippo,A_direct,Compound::DB00445,Epirubicin,0.9508667,0.9961513790891597,0.2,0.6261756735740526,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB00445,Epirubicin,Tier A,3,True
+Sanfilippo,A_direct,Compound::DB00997,Doxorubicin,0.9149168,0.9884541372674791,0.2,0.6223270526632123,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB00997,Doxorubicin,Tier A,4,True
+Sanfilippo,A_direct,Compound::DB00141,N-Acetyl-D-glucosamine,0.32991675,0.5432969852469531,0.5,0.5918984526971582,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB00141,N-Acetyl-D-glucosamine,Tier A,5,True
+Sanfilippo,B_gnn_suggested,Compound::DB01047,Fluocinonide,0.91692996,0.9903784477228993,0.0,0.49518922386144965,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB01047,Fluocinonide,Tier B,1,True
+Sanfilippo,B_gnn_suggested,Compound::DB00846,Flurandrenolide,0.9146981,0.9878127004490058,0.0,0.4939063502245029,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB00846,Flurandrenolide,Tier B,2,True
+Sanfilippo,B_gnn_suggested,Compound::DB00250,Dapsone,0.87217367,0.9653624118024374,0.0,0.4826812059012187,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB00250,Dapsone,Tier B,3,True
+Sanfilippo,B_gnn_suggested,Compound::DB00654,Latanoprost,0.8099167,0.9236690186016677,0.0,0.46183450930083386,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB00654,Latanoprost,Tier B,4,True
+Sanfilippo,B_gnn_suggested,Compound::DB00384,Triamterene,0.79283166,0.90891597177678,0.0,0.45445798588839,Disease::PROJECT::Sanfilippo,Sanfilippo,Compound::DB00384,Triamterene,Tier B,5,True
+Tay-Sachs,A_direct,Compound::DB01254,Dasatinib,0.47980982,0.6876202694034638,0.39352899401602337,0.8357213772217611,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB01254,Dasatinib,Tier A,1,True
+Tay-Sachs,A_direct,Compound::DB00419,Miglustat,0.41649008,0.6330981398332264,0.4,0.8165490699166131,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB00419,Miglustat,Tier A,2,True
+Tay-Sachs,A_direct,Compound::DB06616,Bosutinib,0.4196371,0.6369467607440668,0.358344292593671,0.7664037461141221,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB06616,Bosutinib,Tier A,3,True
+Tay-Sachs,A_direct,Compound::DB00445,Epirubicin,0.950395,0.9961513790891597,0.2,0.7480756895445799,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB00445,Epirubicin,Tier A,4,True
+Tay-Sachs,A_direct,Compound::DB00694,Daunorubicin,0.9236293,0.9916613213598461,0.2,0.745830660679923,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB00694,Daunorubicin,Tier A,5,True
+Tay-Sachs,B_gnn_suggested,Compound::DB00851,Dacarbazine,0.9388195,0.994868505452213,0.0,0.4974342527261065,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB00851,Dacarbazine,Tier B,1,True
+Tay-Sachs,B_gnn_suggested,Compound::DB00253,Medrysone,0.8818733,0.9717767799871713,0.0,0.48588838999358563,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB00253,Medrysone,Tier B,2,True
+Tay-Sachs,B_gnn_suggested,Compound::DB00169,Cholecalciferol,0.87471384,0.9692110327132777,0.0,0.48460551635663884,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB00169,Cholecalciferol,Tier B,3,True
+Tay-Sachs,B_gnn_suggested,Compound::DB00449,Dipivefrin,0.8604475,0.962796664528544,0.0,0.481398332264272,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB00449,Dipivefrin,Tier B,4,True
+Tay-Sachs,B_gnn_suggested,Compound::DB00384,Triamterene,0.79204524,0.90891597177678,0.0,0.45445798588839,Disease::PROJECT::Tay_Sachs,Tay-Sachs,Compound::DB00384,Triamterene,Tier B,5,True
